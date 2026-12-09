@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9">
+  <meta name="description" content="Discover AmSha's considered collection of elegant handbags, designed for every moment. Shop bags in Pakistan.">
+  <title>AmSha — Carry Elegance. Define Your Style.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "OnlineStore",
+    "name": "AmSha — Bags Collection",
+    "description": "A considered collection of fashionable bags in Pakistan.",
+    "currenciesAccepted": "PKR",
+    "areaServed": "PK"
+  }
+  </script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A little luxury, delivered across Pakistan <span>✦</span> Complimentary delivery on orders over Rs. 10,000</div>
+  <header class="site-header">
+    <button class="icon-button mobile-menu-button" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <a class="brand-logo-link" href="#home" aria-label="AmSha home"><img class="brand-logo" src="assets/amsha-logo.jpeg" alt="AmSha Bags Collection — Carry your style"></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">Our story</a>
+      <a href="#journal">The journal</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button search-toggle" id="searchToggle" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></button>
+      <a class="icon-button account-link" href="#account" aria-label="My account"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 21c.6-4.1 3.2-6.2 7.5-6.2s6.9 2.1 7.5 6.2"></path></svg></a>
+      <button class="icon-button cart-toggle" id="cartToggle" aria-label="Open shopping bag">BAG <span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </header>
+  <div class="search-panel" id="searchPanel" hidden>
+    <label for="searchInput">Find your next favourite</label>
+    <div class="search-field"><input id="searchInput" type="search" placeholder="Search bags, styles, colours…" autocomplete="off"><button id="searchClose" aria-label="Close search">×</button></div>
+  </div>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE AM SHA EDIT · EST. FOR EVERY DAY</p>
+        <h1>Carry elegance.<br><em>Define your style.</em></h1>
+        <p class="hero-subtitle">Discover timeless bags designed for every moment.</p>
+        <a class="button button-dark" href="#shop">Shop the collection <span>↗</span></a>
+        <div class="hero-note"><span class="note-rule"></span><span>Thoughtfully chosen. Made to be yours.</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=1400&q=85" alt="Elegant structured tan handbag against a warm neutral backdrop">
+        <div class="hero-image-caption"><span>THE EVERYWHERE BAG</span><span>01 / 04</span></div>
+        <div class="hero-stamp">A<br>m<br>S</div>
+      </div>
+      <div class="hero-side-label">DESIGNED FOR THE WAY YOU MOVE</div>
+    </section>
+
+    <section class="intro-strip" aria-label="Our philosophy">
+      <span>THE ART OF THE EVERYDAY</span><i>✳</i><span>CONSIDERED IN EVERY DETAIL</span><i>✳</i><span>MADE FOR YOUR MOMENTS</span>
+    </section>
+
+    <section class="section collections-section" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR FORM</p><h2>A bag for every <em>chapter.</em></h2></div>
+        <a class="text-link" href="#shop">Explore all styles <span>↗</span></a>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card collection-large" href="#shop?category=Shoulder%20Bags">
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=80" alt="Classic shoulder bag in warm leather tones" loading="lazy">
+          <span class="collection-index">01 — THE CLASSIC</span><span class="collection-title">Shoulder bags <b>↗</b></span>
+        </a>
+        <a class="collection-card" href="#shop?category=Tote%20Bags">
+          <img src="https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=900&q=80" alt="Spacious tote bag ready for everyday essentials" loading="lazy">
+          <span class="collection-index">02 — THE EVERYDAY</span><span class="collection-title">Tote bags <b>↗</b></span>
+        </a>
+        <a class="collection-card" href="#shop?category=Crossbody%20Bags">
+          <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80" alt="Compact crossbody bag in a timeless silhouette" loading="lazy">
+          <span class="collection-index">03 — ON THE MOVE</span><span class="collection-title">Crossbody <b>↗</b></span>
+        </a>
+        <a class="collection-card" href="#shop?category=Party%20%26%20Evening%20Bags">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80" alt="An elegant statement bag for evening occasions" loading="lazy">
+          <span class="collection-index">04 — AFTER HOURS</span><span class="collection-title">Evening bags <b>↗</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="campaign">
+      <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=1800&q=85" alt="A refined handbag styled with a neutral, modern wardrobe" loading="lazy">
+      <div class="campaign-content"><p class="eyebrow">THE NEW SEASON, YOUR WAY</p><h2>Quietly <em>extraordinary.</em></h2><p>Meet the pieces that make an everyday entrance.</p><a class="button button-light" href="#shop?sort=newest">Discover new arrivals <span>↗</span></a></div>
+      <span class="campaign-mark">AM / 26</span>
+    </section>
+
+    <section class="section products-section" id="shop">
+      <div class="section-heading products-heading">
+        <div><p class="eyebrow">THE CONSIDERED COLLECTION</p><h2 id="shopTitle">Pieces to <em>keep close.</em></h2></div>
+        <div class="shop-controls">
+          <label class="sr-only" for="categoryFilter">Filter by category</label>
+          <select id="categoryFilter"><option value="all">All bags</option></select>
+          <label class="sr-only" for="sortSelect">Sort products</label>
+          <select id="sortSelect"><option value="featured">Sort: Featured</option><option value="price-low">Price: Low to high</option><option value="price-high">Price: High to low</option><option value="newest">Newest</option><option value="popular">Popularity</option></select>
+        </div>
+      </div>
+      <div class="category-pills" id="categoryPills" aria-label="Shop by category"></div>
+      <p class="result-count" id="resultCount" aria-live="polite"></p>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state" id="emptyState" hidden><p>Nothing in this edit just yet.</p><button class="text-link" id="clearFilters">See all bags ↗</button></div>
+    </section>
+
+    <section class="editorial">
+      <div class="editorial-image"><img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1200&q=85" alt="Close detail of a beautifully finished bag" loading="lazy"><span>DETAILS THAT MATTER</span></div>
+      <div class="editorial-copy"><p class="eyebrow">A NOTE ON AM SHA</p><h2>More than an accessory.<br><em>A little piece of you.</em></h2><p>We believe the right bag does more than carry your day. It makes the ordinary feel considered, the last-minute feel effortless, and every entrance a little more yours.</p><a class="text-link" href="#about">A little about us <span>↗</span></a><span class="editorial-number">AMSHA / 01</span></div>
+    </section>
+
+    <section class="offer-band" id="journal"><div class="offer-star">✳</div><div><p class="eyebrow">A LITTLE SOMETHING, JUST BECAUSE</p><h2>Your first order, <em>10% more lovely.</em></h2><p>Use code <strong>WELCOME10</strong> at checkout. Terms apply.</p></div><a class="button button-outline" href="#shop">Find your favourite <span>↗</span></a></section>
+
+    <section class="section promise-section">
+      <p class="eyebrow">THE AM SHA PROMISE</p><h2>Good things, <em>thoughtfully done.</em></h2>
+      <div class="promise-grid"><article><span>01</span><h3>Considered design</h3><p>Timeless silhouettes and little details worth noticing.</p></article><article><span>02</span><h3>Made for real life</h3><p>Lovely to look at. Easy to live with, wherever the day takes you.</p></article><article><span>03</span><h3>Here when you need us</h3><p>Questions about your order? Our team is just a message away.</p></article></div>
+      <p class="review-note">We’re just getting started. Verified customer reviews will appear here as our community grows.</p>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow">A NOTE FROM US, NOW AND THEN</p><h2>A little more <em>AmSha.</em></h2><p>New arrivals, considered edits, and the occasional lovely surprise.</p></div>
+      <form id="newsletterForm"><label for="newsletterEmail" class="sr-only">Your email address</label><div class="newsletter-field"><input id="newsletterEmail" type="email" placeholder="Your email address" required><button type="submit" aria-label="Subscribe to newsletter">JOIN US ↗</button></div><small id="newsletterMessage">By subscribing, you agree to receive occasional emails from AmSha.</small></form>
+    </section>
+
+    <section class="content-page" id="about">
+      <p class="eyebrow">OUR STORY</p><h1>Welcome to AmSha, <em>where style meets elegance.</em></h1>
+      <p class="content-lead">We bring you a carefully selected collection of fashionable bags designed to complement your personality and everyday lifestyle. From everyday essentials to statement pieces, find the perfect bag for every occasion.</p>
+      <p>AmSha is a love letter to the pieces we reach for again and again: thoughtful shapes, lovely details, and a feeling that is unmistakably yours. We’re building our collection with care and can’t wait to have you along for the journey.</p>
+      <a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a>
+    </section>
+    <section class="content-page" id="contact">
+      <p class="eyebrow">WE’RE HERE FOR YOU</p><h1>Say <em>hello.</em></h1><p class="content-lead">Questions about a bag, your order, or anything else? We’d love to hear from you.</p>
+      <div class="contact-grid"><div><span class="eyebrow">EMAIL</span><a href="mailto:hello@amsha.pk">hello@amsha.pk</a></div><div><span class="eyebrow">WHATSAPP</span><a href="https://wa.me/?text=Hello%20AmSha%2C%20I%20have%20a%20question." target="_blank" rel="noreferrer">Message our team ↗</a></div><div><span class="eyebrow">HOURS</span><p>Monday–Saturday, 10:00–18:00 PKT</p></div></div>
+    </section>
+    <section class="content-page" id="account">
+      <p class="eyebrow">YOUR AM SHA</p><h1>Welcome <em>back.</em></h1><p class="content-lead">Customer accounts are not connected in this storefront preview. We don’t collect or store passwords here.</p><p>For launch, connect a secure authentication provider and customer database before enabling registration or sign-in.</p><a class="button button-dark" href="#contact">Ask us a question <span>↗</span></a>
+    </section>
+    <section class="content-page" id="tracking">
+      <p class="eyebrow">A LITTLE UPDATE</p><h1>Track your <em>order.</em></h1><p class="content-lead">Enter an order reference to check an order placed in this browser preview.</p>
+      <form class="tracking-form" id="trackingForm"><label for="trackingCode">Order reference</label><div><input id="trackingCode" placeholder="e.g. AMS-123456" required><button class="button button-dark" type="submit">Look it up ↗</button></div></form><p id="trackingResult" class="form-message" aria-live="polite"></p>
+    </section>
+    <section class="content-page" id="faq">
+      <p class="eyebrow">THE LITTLE DETAILS</p><h1>A few <em>good questions.</em></h1>
+      <details><summary>Where do you deliver?</summary><p>AmSha is designed for customers in Pakistan. Delivery coverage and charges are shown at checkout once delivery service is configured.</p></details>
+      <details><summary>Which payment methods are available?</summary><p>Cash on Delivery can be selected in this preview. Bank transfer, Easypaisa, JazzCash, and card payments require provider setup and verified payment callbacks before they can be enabled.</p></details>
+      <details><summary>How can I return or exchange an item?</summary><p>Please contact our team before returning an item. A final return and exchange policy, including timeframes and eligibility, must be confirmed by AmSha before launch.</p></details>
+      <details><summary>Are the product reviews real?</summary><p>We do not display fabricated customer reviews. Verified reviews can be added after a review collection system is connected.</p></details>
+    </section>
+    <section class="content-page policy-page" id="shipping"><p class="eyebrow">THE PRACTICALITIES</p><h1>Shipping &amp; <em>delivery.</em></h1><p class="content-lead">Delivery estimates, carrier coverage, and final delivery charges are not yet configured.</p><p>For a live store, publish your confirmed service areas, dispatch timeline, carrier details, delivery-fee rules, and process for delayed or undeliverable orders. The checkout in this preview shows an illustrative delivery charge only and does not book a shipment.</p></section>
+    <section class="content-page policy-page" id="returns"><p class="eyebrow">THE PRACTICALITIES</p><h1>Returns &amp; <em>exchanges.</em></h1><p class="content-lead">Your final returns and exchange terms should be confirmed before accepting live orders.</p><p>Define the eligibility window, item-condition requirements, sale-item rules, return shipping responsibilities, refund method and timing, and how to request an exchange. Contact hello@amsha.pk for assistance.</p></section>
+    <section class="content-page policy-page" id="privacy"><p class="eyebrow">YOUR PRIVACY MATTERS</p><h1>Privacy <em>notice.</em></h1><p class="content-lead">This storefront preview stores cart and demo order details only in your browser’s local storage.</p><p>No account passwords, payment details, newsletter subscriptions, or analytics are sent to a server by this preview. Before launch, replace this notice with a reviewed policy describing the real services, data collected, purpose, retention, processors, and customer rights.</p></section>
+    <section class="content-page policy-page" id="terms"><p class="eyebrow">THE IMPORTANT BITS</p><h1>Terms &amp; <em>conditions.</em></h1><p class="content-lead">This preview is not a live shop and does not accept or transmit orders.</p><p>Product descriptions, prices, stock counts, discount, shipping charge, and sample order details are illustrative only. Confirm final terms, pricing, taxation, consumer notices, and governing law with qualified local advisers before launch.</p></section>
+    <section class="content-page" id="admin">
+      <p class="eyebrow">STORE MANAGEMENT</p><h1>AmSha <em>studio.</em></h1><p class="content-lead">Protected product and order management needs a server and authenticated admin role. This preview has no admin sign-in and cannot safely modify live inventory.</p><p>Connect an admin dashboard to a database with server-side authorization before managing customer data or orders.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><div class="footer-brand"><a class="brand-logo-link footer-logo-link" href="#home" aria-label="AmSha home"><img class="brand-logo" src="assets/amsha-logo.jpeg" alt="AmSha Bags Collection — Carry your style"></a><p>Carry elegance. Define your style.<br>A considered collection, from Pakistan with love.</p><div class="social-links"><a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noreferrer">Facebook ↗</a><a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok ↗</a></div></div><div class="footer-links"><div><h3>EXPLORE</h3><a href="#shop">Shop all</a><a href="#collections">Collections</a><a href="#about">Our story</a><a href="#contact">Contact us</a></div><div><h3>HERE TO HELP</h3><a href="#faq">FAQs</a><a href="#shipping">Shipping &amp; delivery</a><a href="#returns">Returns &amp; exchanges</a><a href="#tracking">Track an order</a></div><div><h3>THE IMPORTANT BITS</h3><a href="#privacy">Privacy notice</a><a href="#terms">Terms &amp; conditions</a><a href="#admin">Store management</a></div></div></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> AmSha Bags Collection</span><span>MADE FOR THE MOMENTS THAT MATTER</span><span>PRICES SHOWN IN PKR</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+  <dialog class="product-dialog" id="productDialog" aria-labelledby="dialogProductName">
+    <button class="icon-button dialog-close" id="productDialogClose" aria-label="Close product details">×</button>
+    <div class="dialog-product-layout"><button class="dialog-product-image" id="dialogZoom" aria-label="Zoom product image"><img id="dialogImage" src="" alt=""></button>
+      <div class="dialog-product-copy"><p class="eyebrow" id="dialogCategory"></p><h2 id="dialogProductName"></h2><p class="dialog-price" id="dialogPrice"></p><p id="dialogDescription"></p><dl class="product-specs"><div><dt>Colour</dt><dd id="dialogColor"></dd></div><div><dt>Material</dt><dd id="dialogMaterial"></dd></div><div><dt>Size</dt><dd>One size</dd></div><div><dt>Availability</dt><dd id="dialogStock"></dd></div></dl><p class="dialog-rating">Customer reviews · not yet available</p><div class="dialog-actions"><label for="dialogQuantity">Quantity</label><select id="dialogQuantity" aria-label="Quantity"></select><button class="button button-dark" id="dialogAdd" type="button">Add to bag <span>↗</span></button></div><p class="dialog-delivery">Complimentary delivery on orders over Rs. 10,000.</p></div>
+    </div>
+    <div class="related-products"><p class="eyebrow">A FEW MORE TO LOVE</p><div id="relatedProducts"></div></div>
+  </dialog>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your bag <span id="drawerCount">(0)</span></h2></div><button class="icon-button close-drawer" id="cartClose" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-bottom"><form class="coupon-form" id="couponForm"><label for="couponInput">A little extra lovely?</label><div><input id="couponInput" placeholder="Discount code"><button type="submit">APPLY</button></div><span id="couponMessage" aria-live="polite"></span></form>
+      <div class="totals-row"><span>Subtotal</span><span id="cartSubtotal">Rs. 0</span></div><div class="totals-row"><span>Delivery</span><span id="cartDelivery">Calculated at checkout</span></div><div class="totals-row discount-row" id="discountRow" hidden><span>WELCOME10</span><span id="cartDiscount"></span></div>
+      <a class="button button-dark checkout-link" href="#checkout" id="checkoutLink">Continue to checkout <span>↗</span></a><p class="secure-note">Preview only · no payment is collected</p>
+    </div>
+  </aside>
+  <section class="checkout-view" id="checkout" hidden>
+    <div class="checkout-heading"><a href="#shop" class="text-link">← Continue shopping</a><p class="eyebrow">A FEW LAST DETAILS</p><h1>Make it <em>yours.</em></h1><p>This is a local storefront preview. No order or payment is transmitted.</p></div>
+    <form class="checkout-layout" id="checkoutForm">
+      <div class="checkout-fields"><fieldset><legend>01 &nbsp; Delivery details</legend><div class="form-grid"><label>First name<input name="firstName" required autocomplete="given-name"></label><label>Last name<input name="lastName" required autocomplete="family-name"></label><label class="full-field">Email address<input name="email" type="email" required autocomplete="email"></label><label class="full-field">Phone number<input name="phone" type="tel" required autocomplete="tel" placeholder="+92"></label><label class="full-field">Street address<input name="address" required autocomplete="street-address"></label><label>City<input name="city" required autocomplete="address-level2"></label><label>Province<input name="province" required autocomplete="address-level1"></label><label class="full-field">Delivery notes <span class="optional">(optional)</span><input name="notes"></label></div></fieldset>
+      <fieldset><legend>02 &nbsp; Payment method</legend><div class="payment-options"><label class="payment-option"><input type="radio" name="payment" value="cod" checked><span><b>Cash on Delivery</b><small>Available for this local preview only; not a live order.</small></span><i>LOCAL PREVIEW ONLY</i></label><label class="payment-option unavailable"><input type="radio" name="payment" value="bank" disabled><span><b>Bank transfer</b><small>Integration required before accepting transfers.</small></span><i>NOT CONNECTED</i></label><label class="payment-option unavailable"><input type="radio" name="payment" value="wallet" disabled><span><b>Easypaisa / JazzCash</b><small>Merchant account and verified provider callback required.</small></span><i>NOT CONNECTED</i></label><label class="payment-option unavailable"><input type="radio" name="payment" value="card" disabled><span><b>Card payment</b><small>Supported payment gateway integration required.</small></span><i>NOT CONNECTED</i></label></div></fieldset>
+      <label class="consent-check"><input type="checkbox" required> I have reviewed the <a href="#shipping">delivery information</a> and understand this preview does not place a live order.</label>
+      <button class="button button-dark place-order-button" type="submit">Place demo order <span>↗</span></button><p class="form-message" id="checkoutMessage" aria-live="polite"></p>
+      </div><aside class="order-summary"><p class="eyebrow">YOUR ORDER</p><div id="checkoutItems"></div><div class="totals-row"><span>Subtotal</span><span id="checkoutSubtotal">Rs. 0</span></div><div class="totals-row"><span>Delivery</span><span id="checkoutDelivery">Rs. 0</span></div><div class="totals-row discount-row" id="checkoutDiscountRow" hidden><span>Discount</span><span id="checkoutDiscount"></span></div><div class="totals-row order-total"><span>Total</span><span id="checkoutTotal">Rs. 0</span></div><p class="secure-note">No payment is collected in preview mode.</p></aside>
+    </form>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
